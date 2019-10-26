@@ -10,7 +10,7 @@ Together, this SMS hotline and case management systems can help organizations be
 
 
 # Contributing
-Reach is an open source project available under the Apache 2.0 license. Contributions are welcome and encouraged. For detailed information about contributing, check out [CONTRIBUTING.md](./CONTRIBUTING.md).
+Reach is an open source project available under the Apache 2.0 license. Contributions are welcome and encouraged. For detailed information about contributing, check out [CONTRIBUTING.md](https://github.com/Reach-Technologies/reach/wiki/Contributing).
 
 ## Local Development and Testing
 To develop and test Reach on your local host follow these instructions:
