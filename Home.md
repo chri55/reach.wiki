@@ -6,7 +6,7 @@ Reach's integrated case management systems allows for the collection of de-ident
 Together, this SMS hotline and case management systems can help organizations better manage care for their patient population.
 
 # Platform Diagram
-![[https://github.com/Reach-Technologies/reach/blob/master/img/reach_platform.png|alt=platformdiagram]]
+[[https://github.com/Reach-Technologies/reach/blob/master/img/reach_platform.png|alt=platformdiagram]]
 
 
 # Contributing
